@@ -28,15 +28,31 @@
   - firstname: ["Dongseok"]
     url: https://dongseok1220.github.io/
 
-"Lamparth":
+"lamparth":
   - firstname: ["Max"]
     url: https://www.maxlamparth.com/
+
+"no":
+  - firstname: ["Albert"]
+    url: https://ai-isl.yonsei.ac.kr/albert-no.html
 
 "seo":
   - firstname: ["Yeongbin"]
     url: https://ybseo-ac.github.io/
+
+  - firstname: ["Wooseok"]
+    url: https://just1nseo.github.io/
     
 "jung":
   - firstname: ["Chanjoo"]
     url: https://sites.google.com/view/chanjoojung/
 
+"yoon":
+  - firstname: ["Sangyeon"]
+    url: https://ssangyeon.github.io/
+
+"wu":
+  - firstname: ["Fangzhao"]
+    url: https://scholar.google.com/citations?user=0SZVO0sAAAAJ&hl=en
+
+    
